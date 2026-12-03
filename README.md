@@ -76,3 +76,12 @@ All six automated tests passed during local testing.
 - Additional file import formats
 - Production deployment and scalability
 
+## Live Deployment
+
+- Live Application: https://collabdocs-2qzn.onrender.com
+- GitHub Repository: https://github.com/uppatala20/CollabDocs
+- Hosting Platform: Render (Free Tier)
+
+The deployed application has been manually tested for document creation, editing, saving, sharing, collaborator access, and text file import.
+
+Note: The free instance may take 50 seconds or more to start after inactivity. SQLite data may be lost when the instance restarts.

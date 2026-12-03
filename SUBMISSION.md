@@ -66,3 +66,29 @@ The implementation prioritizes functional
 features, simplicity and maintainability
 within the assignment time constraints.
 
+## Live Deployment
+
+- Live Application: https://collabdocs-2qzn.onrender.com
+- GitHub Repository: https://github.com/uppatala20/CollabDocs
+- Hosting Platform: Render (Free Tier)
+- Deployment Status: Successful
+
+## Live Application Testing
+
+The following features were manually tested on the deployed application:
+
+- Document creation and editing
+- Document saving
+- Document sharing between demo users
+- Collaborator access and editing
+- Verification of collaborator changes by the document owner
+- Plain text file import
+
+All the above manual tests passed.
+
+## Deployment Limitations
+
+- The free hosting instance may take 50 seconds or more to start after inactivity.
+- SQLite data may be lost when the hosting instance restarts.
+- Demo user selection is used instead of production authentication.
+- Collaboration uses manual saving rather than real-time synchronization.
